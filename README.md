@@ -74,7 +74,7 @@ git clone https://github.com/mcastaneda846/task-timer-app-.git
 ## 2. Entrar al proyecto
 
 ```bash
-cd todo-app
+cd task-timer-app-
 ```
 
 ---
